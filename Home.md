@@ -85,7 +85,7 @@ BTS has 7 members: 3 rappers and 4 vocalists. They each possess unique dance ski
 1. Dark & Wild (2014)
 - The Most Beautiful Moment in Life Pt. 1 (2015)
 - The Most Beautiful Moment in Life Pt. 2 (2015)
-- The Most Beautiful Moment in Life Young Forever (2016)
+- The Most Beautiful Moment in Life: Young Forever (2016)
 
 ![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/wings.jpg)
 
