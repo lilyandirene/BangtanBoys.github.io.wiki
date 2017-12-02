@@ -81,16 +81,20 @@ BTS has 7 members: 3 rappers and 4 vocalists. They each possess unique dance ski
 - O!RUL8,2? (2013)
 - Skool Luv Affair (2014)
 
+![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/edgy.jpg)
 1. Dark & Wild (2014)
 - The Most Beautiful Moment in Life Pt. 1 (2015)
 - The Most Beautiful Moment in Life Pt. 2 (2015)
 - The Most Beautiful Moment in Life Young Forever (2016)
+
+![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/wings.jpg)
 
 2. Wings (2016)
 - Extension: Wings You Never Walk Alone (2017)
 - Love Yourself 承 Her (2017)
 
 ## South Korean Music Awards Show Wins
+![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/chink%202.jpg)
 - Melon Music Awards
 - Melon Popularity Awards
 - Mnet Asian Music Awards
