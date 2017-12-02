@@ -8,4 +8,4 @@ _Born_: September 1, 1997
 
 _Hometown_: Busan, South Korea
 
-Jungkook is the main vocalist, lead dancer, and maknae (the youngest). He is popular for his remarkable vocals, making him the main one. His [breathy technique and vibrato](https://www.youtube.com/watch?v=lECWjhAEly0) make the hearts of fans shake. He's called the _Golden Maknae_ for being talented in every field, such as Taekwondo, video games, art, photography, etc.
+Jungkook is the main vocalist, lead dancer, and maknae (the youngest member). He is popular for his remarkable vocals, as his voice falls in the G2-Bb5 range. His [breathy technique and vibrato](https://www.youtube.com/watch?v=lECWjhAEly0) make the hearts of fans shake. He's referred to as the _Golden Maknae_ for being talented in every field, such as Taekwondo, video games, art, photography, etc.
