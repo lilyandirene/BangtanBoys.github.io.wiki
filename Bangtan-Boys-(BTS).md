@@ -18,7 +18,7 @@ BTS has 7 members: 3 rappers and 4 vocalists. They each possess unique dance ski
       
 - His positions are vocalist and visual of the group. 
       
-- Nickname is _Pink princess_
+- Nicknames are _Pink princess_ and _Worldwide Handsome_
       
   ### Min Yoongi **(Suga)**
 ![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/salt%202.png)
