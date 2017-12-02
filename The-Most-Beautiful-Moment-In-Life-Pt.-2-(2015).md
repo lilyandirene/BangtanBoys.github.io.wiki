@@ -1,6 +1,6 @@
 ![](https://s3-ap-northeast-1.amazonaws.com/ibighit/ilarge/1.jpg)
 
-## Track list
+## Track List
 
 1. Intro: Never mind
 2. Run
