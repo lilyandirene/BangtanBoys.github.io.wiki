@@ -77,7 +77,7 @@ BTS has 7 members: 3 rappers and 4 vocalists. They each possess unique dance ski
   
 ## Albums
 
-- 2 Cool 4 Skool (2013)
+- [2 Cool 4 Skool](https://github.com/lilyandirene/BangtanBoys.github.io/wiki/2-Cool-4-Skool-(2013)) (2013)
 - O!RUL8,2? (2013)
 - Skool Luv Affair (2014)
 
