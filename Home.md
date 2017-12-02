@@ -90,7 +90,7 @@ BTS has 7 members: 3 rappers and 4 vocalists. They each possess unique dance ski
 ![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/wings.jpg)
 
 2. Wings (2016)
-- Extension: Wings You Never Walk Alone (2017)
+- You Never Walk Alone (2017)
 - Love Yourself 承 Her (2017)
 
 ## South Korean Music Awards Show Wins
