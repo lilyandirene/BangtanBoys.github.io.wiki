@@ -7,5 +7,6 @@ BTS is an up and rising Korean boy group that formed in 2013.
 
 
 Learn more about them via the sidebar!
+Or visit the official BTS [website](bts.ibighit.com)
 
 ![](https://github.com/lilyandirene/BangtanBoys.github.io/blob/master/hitsdd_photo_gal__photo_30012312.jpg)
